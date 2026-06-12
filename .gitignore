@@ -50,3 +50,36 @@ Thumbs.db
 *.7z
 *.tmp
 *.temp
+# Runtime / local state
+*.pid
+*.seed
+*.pid.lock
+*.local
+
+# Package manager caches
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnpm-store/
+
+# Test / framework caches
+.eslintcache
+.stylelintcache
+.vitest/
+.playwright/
+
+# Large generated assets / database dumps
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+*.backup
+*.iso
+*.img
+*.mp4
+*.mov
+*.avi
+*.mkv
