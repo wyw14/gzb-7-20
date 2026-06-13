@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ens001",
+    "creatorId": "user001",
+    "title": "吉他二重奏·卡农",
+    "mainPiece": "帕赫贝尔卡农（吉他二重奏版）",
+    "creatorPart": "吉他1声部",
+    "missingParts": ["吉他2声部"],
+    "requiredLevel": "中级",
+    "rehearsalTime": "每周六下午3:00-5:00",
+    "location": "星海音乐厅排练室",
+    "description": "寻找一位中级以上水平的吉他手一起排练卡农二重奏，已有现成乐谱，计划一个月内完成排练后录制视频。",
+    "status": "recruiting",
+    "applications": [],
+    "createdAt": "2026-06-01T10:00:00.000Z"
+  },
+  {
+    "id": "ens002",
+    "creatorId": "user002",
+    "title": "钢琴小提琴奏鸣曲",
+    "mainPiece": "贝多芬第五小提琴奏鸣曲「春」",
+    "creatorPart": "钢琴",
+    "missingParts": ["小提琴"],
+    "requiredLevel": "高级",
+    "rehearsalTime": "每周三晚上7:00-9:00",
+    "location": "市立音乐学校琴房",
+    "description": "本人钢琴专业，寻找小提琴伙伴合奏贝多芬春之奏鸣曲，需高级水平，有合奏经验优先。目标：年底社区音乐会演出。",
+    "status": "recruiting",
+    "applications": [],
+    "createdAt": "2026-06-05T14:30:00.000Z"
+  },
+  {
+    "id": "ens003",
+    "creatorId": "user003",
+    "title": "弦乐四重奏·莫扎特",
+    "mainPiece": "莫扎特弦乐小夜曲 K.525",
+    "creatorPart": "第一小提琴",
+    "missingParts": ["第二小提琴", "中提琴", "大提琴"],
+    "requiredLevel": "中级",
+    "rehearsalTime": "每周日上午10:00-12:00",
+    "location": "文化艺术中心排练厅",
+    "description": "组建弦乐四重奏，排练莫扎特小夜曲。目前已有第一小提琴，还需第二小提琴、中提琴和大提琴各一位。中级以上水平即可，欢迎热爱室内乐的朋友！",
+    "status": "recruiting",
+    "applications": [],
+    "createdAt": "2026-06-10T09:00:00.000Z"
+  }
+]

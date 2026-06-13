@@ -45,6 +45,24 @@ const routes = [
     meta: { title: '练琴打卡', requiresAuth: true }
   },
   {
+    path: '/ensembles',
+    name: 'Ensembles',
+    component: () => import('../views/Ensembles.vue'),
+    meta: { title: '合奏计划' }
+  },
+  {
+    path: '/ensembles/create',
+    name: 'EnsembleCreate',
+    component: () => import('../views/EnsembleCreate.vue'),
+    meta: { title: '发起合奏', requiresAuth: true }
+  },
+  {
+    path: '/ensembles/:id',
+    name: 'EnsembleDetail',
+    component: () => import('../views/EnsembleDetail.vue'),
+    meta: { title: '合奏详情' }
+  },
+  {
     path: '/messages',
     name: 'Messages',
     component: () => import('../views/Messages.vue'),

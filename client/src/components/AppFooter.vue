@@ -21,7 +21,7 @@
         <ul>
           <li><router-link to="/buddies">寻找搭子</router-link></li>
           <li><router-link to="/checkin">练琴打卡</router-link></li>
-          <li><a href="#">热门曲目</a></li>
+          <li><router-link to="/ensembles">合奏计划</router-link></li>
         </ul>
       </div>
       <div class="footer-section">

@@ -68,4 +68,14 @@ export const recommendApi = {
   pieces: (userId) => api.get(`/recommendations/pieces/${userId}`)
 }
 
+export const ensembleApi = {
+  list: (params) => api.get('/ensembles', { params }),
+  get: (id) => api.get(`/ensembles/${id}`),
+  create: (data) => api.post('/ensembles', data),
+  update: (id, data) => api.put(`/ensembles/${id}`, data),
+  remove: (id) => api.delete(`/ensembles/${id}`),
+  apply: (id, data) => api.post(`/ensembles/${id}/apply`, data),
+  handleApplication: (id, applicantId, data) => api.put(`/ensembles/${id}/applications/${applicantId}`, data)
+}
+
 export default api
